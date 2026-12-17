@@ -7,14 +7,22 @@ license.workspace = true
 authors.workspace = true
 repository.workspace = true
 homepage.workspace = true
-description = "The EB Garamond typeface as embedded font assets for the Smearor ecosystem - behind `EmbeddedFont` tables."
+description = "The EB Garamond typeface as embedded font assets for the Smearor ecosystem - 10 OpenType variants behind `EmbeddedFont` tables."
 
 [features]
 default = []
 # every bundled variant
-all = ["regular", "bold"]
-regular = []
+all = ["bold", "bold-italic", "extra-bold", "extra-bold-italic", "italic", "medium", "medium-italic", "regular", "semi-bold", "semi-bold-italic"]
 bold = []
+bold-italic = []
+extra-bold = []
+extra-bold-italic = []
+italic = []
+medium = []
+medium-italic = []
+regular = []
+semi-bold = []
+semi-bold-italic = []
 
 [dependencies]
 smearor-commons-font.workspace = true
