@@ -1,0 +1,20 @@
+[package]
+name = "ebgaramond"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "The EB Garamond typeface as embedded font assets for the Smearor ecosystem - behind `EmbeddedFont` tables."
+
+[features]
+default = []
+# every bundled variant
+all = ["regular", "bold"]
+regular = []
+bold = []
+
+[dependencies]
+smearor-commons-font.workspace = true
